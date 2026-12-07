@@ -2,7 +2,7 @@
 layout: post
 title: "Why Your Gaming Laptop Needs a Break"
 date: 2026-12-07
-excerpt: "Thermal throttling is why your game starts lagging after an hour. Here's how it works, why it's a big deal for edge AI, and how my research is trying to get ahead of it."
+excerpt: "Ever wondered why your computer gets laggy if you've been playing a game for a long time? Or your phone slows down when you have too many apps open? This is due to thermal throttling. Here's how it works, why it's a big deal for edge AI, and how my research is trying to get ahead of it."
 image: /assets/images/thermal/thermal1.jpg
 image_alt: "A gamer on a hot laptop whose frame rate drops from 144 to 48 FPS after it heats up"
 author: "Rohan Khetan"
