@@ -54,4 +54,4 @@ I believe that time could come relatively soon, but there are a couple of develo
 
 Of course, each car would still need to be capable of making its own decisions if communication fails.
 
-It's interesting that I am learning how to drive at the same time that we are teaching computers how to drive. I wonder if, in a few decades, learning to drive will even be a necessary skill.
+<span style="font-weight: 600;">It's interesting that I am learning how to drive at the same time that we are teaching computers how to drive. I wonder if, in a few decades, learning to drive will even be a necessary skill.</span>
