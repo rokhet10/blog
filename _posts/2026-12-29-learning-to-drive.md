@@ -3,8 +3,8 @@ layout: post
 title: "Learning to Drive While Cars Learn to Drive Themselves"
 date: 2026-12-29
 excerpt: "My family and I took a self-driving Tesla for a test drive. It handled rush-hour traffic with ease, but it got me thinking about giving up control, why self-driving cars need edge computing, and whether I'll even need a driver's license someday."
-image: /assets/images/TeslaSelfDrive.png
-image_alt: "A teen in the driver's seat of a self-driving Tesla, hands off the wheel, as it approaches a roundabout near a Tesla dealership"
+image: /assets/images/RohanDriving-cropped.jpg
+image_alt: "Rohan Khetan smiling behind the wheel while practicing driving"
 author: "Rohan Khetan"
 ---
 
