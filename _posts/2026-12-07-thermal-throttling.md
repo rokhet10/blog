@@ -3,8 +3,8 @@ layout: post
 title: "Why Your Gaming Laptop Needs a Break"
 date: 2026-12-07
 excerpt: "Ever wondered why your computer gets laggy if you've been playing a game for a long time? Or your phone slows down when you have too many apps open? This is due to thermal throttling. Here's how it works, why it's a big deal for edge AI, and how my research is trying to get ahead of it."
-image: /assets/images/thermal/thermal1.jpg
-image_alt: "A gamer on a hot laptop whose frame rate drops from 144 to 48 FPS after it heats up"
+image: /assets/images/thermal/thermal2.jpg
+image_alt: "An overheating NVIDIA Jetson board next to a laptop comparing a device that runs until it throttles with a thermal-aware scheduler that adapts early"
 author: "Rohan Khetan"
 ---
 
@@ -24,6 +24,8 @@ Once it hits a certain threshold, the device steps in and lowers its **clock fre
 
 That's the tradeoff. The device cools down, but your game gets laggy and apps run slower. 
 
+![A gamer on a hot laptop whose frame rate drops from 144 to 48 FPS after it heats up](/assets/images/thermal/thermal1.jpg)
+
 ## Why this matters for edge AI
 
 In my [last post]({{ site.baseurl }}/2026/10/05/living-on-the-edge/), I talked about edge AI, which means running AI models directly on a device instead of sending everything to a remote server. Think autonomous robots, smart cameras, and drones.
@@ -39,8 +41,6 @@ Right now, throttling is reactive. The device waits until it's too hot, then slo
 But what if we could see it coming?
 
 That's what I'm working on: a **thermal-aware scheduler** that keeps an eye on how hot the device is getting and adjusts the AI workload *before* throttling kicks in by adjusting its workload such as reducing the number of frames the AI models are asked to process. We cold also switch to a smaller model in addition to reducing the frame rate. 
-
-![An overheating NVIDIA Jetson board next to a laptop comparing a device that runs until it throttles with a thermal-aware scheduler that adapts early](/assets/images/thermal/thermal2.jpg)
 
 Once the device cools off, it can ramp back up.
 
